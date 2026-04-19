@@ -1,0 +1,195 @@
+Privacy Policy — LevelUp Stride
+
+Last updated: April 2025
+
+---
+
+INTRODUCTION
+
+LevelUp Stride is a fitness tracking app built with your privacy as the top priority. We believe your health data belongs to you — and only you. This policy explains exactly what information the app collects, why it collects it, and how it is used. Plain language, no legal jargon.
+
+We do not run any servers. We do not have a database. Your data never leaves your device.
+
+---
+
+1. INFORMATION WE COLLECT
+
+Step count
+Measured by your device's built-in pedometer sensor. The app reads the step count provided by Android — it does not access raw accelerometer data.
+
+GPS location
+Only collected during active outdoor workout sessions (outdoor running, outdoor walking, outdoor cycling). GPS tracking begins when you tap Start on a GPS workout and stops when you tap Stop. We do not track your location at any other time.
+
+Body stats
+Height, weight, and gender that you voluntarily enter during the onboarding setup. These values are used only for calorie and BMI calculations inside the app.
+
+Workout data
+Exercise type, duration, duration in minutes and seconds, calories burned, distance traveled, route coordinates (during GPS workouts), sets, reps, weight used, average speed, and average pace that you log or that are calculated during a session.
+
+Hydration logs
+The number of glasses of water you log each day using the water tracker.
+
+App preferences
+Your chosen theme (dark or light mode), your daily step goal, and your notification preference.
+
+---
+
+2. WHY WE COLLECT THIS INFORMATION
+
+Step and distance tracking
+To display your real-time step count, distance walked, active minutes, and calories burned on the dashboard and in the weekly analytics charts.
+
+Calorie calculation
+Uses your body weight and the MET (Metabolic Equivalent of Task) formula to estimate calories burned during each workout. The formula is: calories = MET value x weight in kg x duration in hours.
+
+GPS route tracking
+To draw your route as a colored line on the OpenStreetMap map during outdoor workouts, and to calculate your live speed in km/h, pace in minutes per km, and total distance traveled.
+
+XP and gamification
+To power the level-up system, achievements, daily step goal rewards, streak tracking, daily challenges, Perfect Day combo bonuses, and the mystery XP reward system.
+
+Analytics and personal records
+To generate your weekly and monthly step charts, show your most active day of the week, compare this week to last week, and display personal records.
+
+Personalization
+To greet you by name, calculate your BMI, and tailor the daily coach messages based on your progress toward your step goal.
+
+---
+
+3. PERMISSIONS WE REQUEST AND WHY
+
+LOCATION — ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION
+
+Why: To track your GPS route during outdoor running, walking, and cycling workouts. Precise location is needed to draw an accurate route line on the map and calculate exact distance and speed.
+
+When: Only while a GPS workout session is actively running on screen. The moment you stop the workout, GPS tracking stops completely.
+
+What we do not do: We do not track your location in the background. We do not store GPS coordinates after the workout session ends. Route points are held in memory during the session and are not saved to any file or database.
+
+---
+
+PHYSICAL ACTIVITY — ACTIVITY_RECOGNITION
+
+Why: Required by Android 10 and above to access the device's built-in step counter (pedometer chip). Without this permission, the app cannot read step count data from the sensor.
+
+When: Active while the app is open so your steps are counted throughout the day.
+
+---
+
+INTERNET — android.permission.INTERNET
+
+Why: To download map tile images from OpenStreetMap servers. These are the images that make up the map background during GPS workouts. Only anonymous tile requests are sent — no personal data, no GPS coordinates, no account information is ever sent over the internet.
+
+What we do not do: We do not upload your workout data, steps, location, or any personal information to any server.
+
+---
+
+VIBRATE
+
+Why: To provide haptic feedback (phone vibration) when you tap buttons, complete milestones, earn XP, unlock achievements, and switch between tabs. This makes the app feel responsive and satisfying to use.
+
+---
+
+POST_NOTIFICATIONS
+
+Why: Required by Android 13 and above to show local notifications. This permission is requested to support future streak reminder notifications. No notifications are currently sent without your explicit action.
+
+---
+
+FOREGROUND_SERVICE and FOREGROUND_SERVICE_LOCATION
+
+Why: Required by Android to keep the step counter sensor and GPS receiver active while the app is open and in use. Without this, Android may suspend the sensor readings when the screen is on but the app is not in focus.
+
+---
+
+RECEIVE_BOOT_COMPLETED
+
+Why: Declared to support future functionality such as resuming step counting after a device restart. This permission is not actively used in the current version.
+
+---
+
+4. HOW WE STORE YOUR DATA
+
+All data is stored locally on your device using SharedPreferences, which is a secure key-value storage system built into Android and iOS.
+
+We do not operate any cloud servers, databases, or backend services. No data is transmitted to any remote server owned or operated by us.
+
+GPS route coordinates recorded during a workout session are stored only in memory (RAM) during that session. They are passed to the summary screen after the workout ends and are not written to persistent storage.
+
+If you uninstall the app, all stored data — including your profile, workout history, step records, achievements, and XP — is permanently and irreversibly deleted from your device.
+
+---
+
+5. THIRD-PARTY SERVICES
+
+OpenStreetMap
+The workout map uses tile images from tile.openstreetmap.org. When the map is displayed, your device downloads map image tiles for the visible area. These requests contain only the map coordinates of the tiles being viewed, not your personal GPS location. OpenStreetMap is a free, open-source mapping service. Their privacy policy is available at openstreetmap.org/privacy.
+
+Google Fonts
+The Manrope typeface used throughout the app is downloaded from Google Fonts servers on first launch. No personal data is sent. Google Fonts privacy information is available at fonts.google.com.
+
+---
+
+6. DATA SHARING
+
+We do not sell your data.
+We do not rent your data.
+We do not share your data with any third party for any commercial purpose.
+We do not have partners, affiliates, or advertisers who receive your data.
+
+The only outbound network requests made by the app are anonymous map tile downloads from OpenStreetMap and the one-time Manrope font download from Google Fonts. Neither of these requests contains your personal information.
+
+---
+
+7. CHILDREN'S PRIVACY
+
+LevelUp Stride is designed for users aged 13 and above. The app is not directed at children under the age of 13.
+
+We do not knowingly collect personal information from children under the age of 13. If you are a parent or guardian and believe your child under 13 has used this app and provided personal information, please contact us at the address below. We will take steps to address the situation promptly.
+
+---
+
+8. YOUR RIGHTS
+
+Access
+You can view all data you have entered — your name, body stats, workout history, achievements, and settings — inside the app at any time without any special request.
+
+Correction
+You can edit your name, height, weight, and gender at any time by going to the Profile screen and tapping the edit button. You can change your daily step goal in Profile under Settings.
+
+Deletion
+You can delete all your data permanently by uninstalling the app from your device. Because all data is stored locally, uninstalling completely removes everything.
+
+Opt-out of step tracking
+You can pause step tracking at any time using the toggle button on the dashboard. The pedometer will stop reading steps until you resume it.
+
+Opt-out of GPS tracking
+GPS is only activated when you explicitly select an outdoor workout type such as Outdoor Run, Outdoor Walk, or Outdoor Cycling and tap Start. Simply choosing any other workout type — strength training, yoga, swimming, HIIT — means GPS is never activated.
+
+---
+
+9. DATA SECURITY
+
+All data is stored on your device in Android's application sandbox. This means other apps on your device cannot access your LevelUp Stride data. The data is protected by your device's built-in security mechanisms including screen lock, device encryption, and the operating system's application isolation.
+
+We do not transmit personal data over the internet, so there is no network transmission to secure.
+
+---
+
+10. CHANGES TO THIS POLICY
+
+If we make material changes to this privacy policy, we will update the Last updated date at the top of this document and publish the new version in this same location.
+
+We encourage you to review this policy periodically. Your continued use of the app after any changes constitutes your acceptance of the updated policy.
+
+---
+
+11. CONTACT
+
+If you have any questions, concerns, or requests regarding this privacy policy or your personal data, please contact us:
+
+Email: hassamsaleem310@gmial.com
+App: LevelUp Stride — Gamified Fitness Tracker
+Developer: Devarco App Team
+
+We will respond to all privacy-related inquiries within 30 days.
